@@ -6,21 +6,18 @@
 <title>Who Would Own God? — Mapping Power at the AGI Labs</title>
 <meta name="description" content="Six labs are racing to build AGI. Trace who actually controls each one — the boards, the supermajority trapdoors, the founder locks — and the structure that would make domination impossible.">
 <meta name="theme-color" content="#0a0a0f">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0a0f'/%3E%3Cpolygon points='16,5 28,26 4,26' fill='none' stroke='%23ff4d4d' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='11' r='2.2' fill='%23ff4d4d'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico?v=20260909" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260909">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=20260909">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20260909">
+<link rel="manifest" href="/site.webmanifest">
 <meta property="og:title" content="Who Would Own God?">
 <meta property="og:description" content="Six labs are racing to build AGI. Trace who actually controls each one — and the structure that would make domination impossible.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Persist Ventures">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://power.scalingefficiency.com/og.png">
-<meta property="og:image" content="https://power.scalingefficiency.com/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
 <meta property="og:url" content="https://power.scalingefficiency.com/">
 <link rel="canonical" href="https://power.scalingefficiency.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<meta property="og:site_name" content="POWER · MAP">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Who Would Own God? — Mapping Power at the AGI Labs">
 <meta name="twitter:description" content="If any lab achieves AGI under today's structures, who holds the keys — and who can say no?">
 <style>
@@ -210,189 +207,25 @@
   .modal .node .ct .role{font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;color:var(--mut)}
   .modal .node .ct .who{font-weight:700;margin-top:2px;font-size:1rem}
   .modal .node .ct .d{color:var(--mut);font-size:.86rem;margin-top:3px}
-
-  /* ══════════ V2 LAYER ══════════ */
-  :root{--serif:'Instrument Serif','Iowan Old Style','Palatino Linotype',Georgia,serif;
-    --mono:'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,monospace;
-    --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
-  html{scroll-padding-top:70px}
-  body{counter-reset:sec}
-  body::after{content:'';position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.055;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-  :focus-visible{outline:2px solid var(--acc2);outline-offset:3px;border-radius:6px}
-  .prog{position:fixed;top:0;left:0;right:0;height:2px;z-index:70;transform-origin:0 50%;transform:scaleX(0);
-    background:linear-gradient(90deg,var(--acc),var(--acc2) 55%,var(--good))}
-  .serif{font-family:var(--serif);font-style:italic;font-weight:400}
-
-  /* type */
-  h1,h2{text-wrap:balance}
-  h1{font-size:clamp(3rem,9vw,7.6rem);line-height:.94;letter-spacing:-.045em;font-weight:900}
-  body.b h1{font-size:clamp(2.7rem,7vw,5.4rem)}
-  h1 .em,h2 .em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em;padding-right:.1em}
-  h1 .em{font-size:1.14em}
-  h2 .em{font-size:1.08em;background:linear-gradient(120deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  h2{font-size:clamp(2rem,4.4vw,3.3rem);line-height:1.04;letter-spacing:-.035em}
-  h2 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--acc2);font-size:1.08em;letter-spacing:-.01em}
-  .sub b{color:var(--ink);font-weight:600}
-  .eyebrow{display:flex;align-items:center;gap:12px}
-  .eyebrow::before{content:'';width:28px;height:1px;background:currentColor;opacity:.7;flex-shrink:0}
-  .close .eyebrow{justify-content:center}
-
-  /* nav */
-  nav .brand{text-decoration:none}
-  nav .links a{position:relative}
-  nav .links a.cur{color:var(--ink)!important}
-  nav .links a.cur::after{content:'';position:absolute;left:0;right:0;bottom:-7px;height:2px;background:var(--acc);border-radius:2px}
-  .menu-b{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:8px 13px;
-    font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
-  @media(max-width:860px){
-    .menu-b{display:inline-flex}
-    nav .links{display:none;position:absolute;top:58px;left:0;right:0;flex-direction:column;gap:0;
-      background:#0a0a0f;border-bottom:1px solid var(--line);padding:6px 26px 16px;box-shadow:0 30px 60px -20px #000}
-    nav.open .links{display:flex}
-    nav .links a{padding:14px 0;border-bottom:1px solid var(--line);font-size:.98rem}
-    nav .links a.cur::after{display:none}
-  }
-
-  /* hero */
-  header{min-height:calc(100svh - 150px);overflow:hidden}
-  #fx{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
-  .hero-c{padding:118px 26px 70px;width:100%}
-  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
-  .btn2{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:40px;font-family:var(--mono);
-    font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line);color:var(--ink);
-    background:rgba(19,19,28,.66);backdrop-filter:blur(8px);transition:transform .2s,border-color .2s,box-shadow .2s;cursor:pointer;text-decoration:none}
-  .btn2:hover{transform:translateY(-2px);border-color:var(--mut)}
-  .btn2.pri{background:linear-gradient(120deg,var(--acc),var(--acc2));color:#140606;border-color:transparent;font-weight:700;box-shadow:0 12px 44px -14px var(--glow)}
-  .btn2.grn{background:linear-gradient(120deg,var(--good),var(--blue));color:#04130d;border-color:transparent;font-weight:700}
-  .apex-l,.base-l{position:absolute;z-index:2;font-family:var(--mono);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;pointer-events:none}
-  .apex-l{transform:translate(-50%,-100%);margin-top:-36px;color:#ffb9b9;text-align:center;white-space:nowrap}
-  .apex-l b{display:block;color:#fff;font-size:.74rem;margin-top:4px;letter-spacing:.14em}
-  .base-l{right:26px;bottom:22px;color:var(--mut)}
-  @media(max-width:900px){.apex-l,.base-l{display:none}#fx{opacity:.6}}
-
-  /* stat band */
-  .stats{border-top:1px solid var(--line);background:linear-gradient(180deg,#0c0c13,var(--bg));position:relative;z-index:3}
-  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-  .stats.three .wrap{grid-template-columns:repeat(3,1fr)}
-  .stat{padding:32px 22px 28px;border-left:1px solid var(--line)}
-  .stat:first-child{border-left:none;padding-left:0}
-  .stat .v{font-size:clamp(2.1rem,4.5vw,3.6rem);font-weight:900;letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums}
-  .stat .v.r{background:linear-gradient(120deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .stat .k{font-family:var(--mono);font-size:.63rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-top:12px;line-height:1.5}
-  .stats .note{grid-column:1/-1;border-top:1px solid var(--line);padding:13px 0 16px;color:var(--mut);font-size:.76rem;line-height:1.5}
-  @media(max-width:760px){
-    .stats .wrap,.stats.three .wrap{grid-template-columns:repeat(2,1fr)}
-    .stat{padding:22px 14px}
-    .stat:nth-child(odd){border-left:none;padding-left:0}
-    .stat:nth-child(n+3){border-top:1px solid var(--line)}
-    .stats.three .stat:nth-child(3){grid-column:1/-1}
-  }
-
-  /* marquee */
-  .marq{overflow:hidden;border-top:1px solid var(--line);background:#0c0c13;padding:15px 0}
-  .marq .trk{display:flex;width:max-content;animation:marq 44s linear infinite}
-  .marq span{font-family:var(--mono);font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--mut);padding:0 22px;white-space:nowrap}
-  .marq i{color:var(--acc);font-style:normal;padding:0 4px}
-  @keyframes marq{to{transform:translateX(-50%)}}
-
-  /* sections: ghost numerals + cards */
-  section{isolation:isolate}
-  section>.wrap{position:relative}
-  section>.wrap::before{content:counter(sec,decimal-leading-zero);counter-increment:sec;position:absolute;right:22px;top:-46px;z-index:-1;
-    font-family:var(--mono);font-weight:700;font-size:clamp(3.4rem,10vw,8rem);line-height:1;letter-spacing:-.05em;
-    color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.075);pointer-events:none;user-select:none}
-  .lab,.cc,.syllogism .step,.org,.tell,.ac,.bn,.lie,.fix,.comp,.callout,.verdict,.qbox,.cside,.vl,.mech{
-    background-image:radial-gradient(380px circle at var(--mx,50%) var(--my,-60%),rgba(255,255,255,.06),transparent 62%);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.035)}
-  .callout p{font-family:var(--serif);font-size:clamp(1.3rem,2.5vw,1.8rem);line-height:1.28}
-  .close .callout p{font-size:clamp(1.55rem,3.3vw,2.4rem);line-height:1.16}
-  .close .callout p b{font-style:italic;font-weight:400;color:var(--acc2)}
-
-  /* modal */
-  .modal .panel{border-radius:22px;box-shadow:0 40px 120px -30px #000,inset 0 1px 0 rgba(255,255,255,.05)}
-  .modal.show .panel{animation:mdl .35s cubic-bezier(.2,.8,.2,1)}
-  @keyframes mdl{from{opacity:0;transform:translateY(18px) scale(.98)}}
-  .modal h3{font-size:2rem;font-weight:900;letter-spacing:-.035em}
-
-  /* end CTA */
-  .endcta{border-top:1px solid var(--line);padding:68px 0;
-    background:radial-gradient(700px 320px at 12% 0%,rgba(255,177,61,.10),transparent 60%),#0c0c13}
-  .endcta .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
-  .ec-h{font-size:clamp(1.8rem,4.2vw,3.1rem);font-weight:900;letter-spacing:-.04em;line-height:1.02;margin-top:14px}
-  .ec-h .serif{background:linear-gradient(120deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent;font-size:1.1em;padding-right:.08em}
-  .endcta p{color:var(--mut);max-width:520px;margin-top:12px;font-size:.98rem}
-  .ec-r{display:flex;gap:12px;flex-wrap:wrap}
-
-  /* footer */
-  footer .f-links{display:flex;gap:20px;flex-wrap:wrap}
-  footer a{color:var(--mut);transition:color .2s}
-  footer a:hover{color:var(--ink)}
-
-  /* share dock */
-  .dock{position:fixed;right:18px;bottom:18px;z-index:65;display:flex;flex-direction:column;align-items:flex-end;gap:10px;
-    opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .3s,transform .3s}
-  .dock.vis{opacity:1;transform:none;pointer-events:auto}
-  .dock .dk-b{padding:12px 20px;background:rgba(15,15,23,.9);box-shadow:0 14px 40px -14px #000}
-  .shpop{display:none;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:7px;min-width:220px;box-shadow:0 24px 70px -20px #000}
-  .shpop.on{display:block;animation:mdl .25s cubic-bezier(.2,.8,.2,1)}
-  .shpop a,.shpop button{display:flex;width:100%;align-items:center;padding:12px 13px;border-radius:9px;color:var(--ink);
-    font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;background:none;border:none;cursor:pointer;text-align:left;text-decoration:none}
-  .shpop a:hover,.shpop button:hover{background:rgba(255,255,255,.06)}
-
-  @media(prefers-reduced-motion:reduce){
-    *,*::before,*::after{animation:none!important;transition:none!important}
-    .reveal{opacity:1;transform:none}
-    html{scroll-behavior:auto}
-  }
-
-  /* ── A: power map ── */
-  .meter .ml{align-items:flex-end}
-  .meter .sc{font-family:var(--sans);font-size:2.3rem;font-weight:900;letter-spacing:-.05em;line-height:.85}
-  .meter .sc small{font-family:var(--mono);font-size:.6rem;color:var(--mut);font-weight:400;letter-spacing:.06em;margin-left:3px}
-  .lab .nm{font-size:1.45rem;font-weight:900;letter-spacing:-.035em}
-  .trace{margin-top:16px;color:var(--mut);font-size:.6rem;display:flex;justify-content:space-between;align-items:center;transition:color .2s}
-  .trace span{transition:transform .25s}
-  .lab:hover .trace,.lab:focus-visible .trace{color:var(--lc,var(--acc))}
-  .lab:hover .trace span{transform:translateX(6px)}
-
-  .cidx{margin-top:26px;display:grid;gap:12px}
-  .cr{display:grid;grid-template-columns:150px 1fr 56px;gap:16px;align-items:center}
-  .cr .cn{font-weight:800;font-size:.98rem;letter-spacing:-.02em}
-  .cr .cn small{display:block;font-family:var(--mono);font-size:.54rem;letter-spacing:.1em;color:var(--mut);font-weight:400;text-transform:uppercase;margin-top:3px}
-  .cr .cb{height:28px;border-radius:8px;background:#16161f;position:relative;border:1px solid var(--line);overflow:hidden}
-  .cr .cfi{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:7px;background:linear-gradient(90deg,transparent,var(--c));opacity:.92;
-    transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
-  .spectrum.in .cr .cfi{width:var(--w)}
-  .cr .cv{font-family:var(--mono);font-weight:700;font-size:1.15rem;text-align:right;color:var(--c)}
-  @media(max-width:640px){.cr{grid-template-columns:96px 1fr 38px;gap:10px}.cr .cn{font-size:.86rem}}
-
-  .tl{display:grid;grid-template-columns:repeat(4,1fr);margin:8px 0 30px;position:relative}
-  .tl::before{content:'';position:absolute;left:0;right:0;top:7px;height:2px;background:linear-gradient(90deg,var(--good),var(--acc2) 45%,var(--acc))}
-  .tn{padding:28px 16px 0 0;position:relative}
-  .tn::before{content:'';position:absolute;left:0;top:0;width:16px;height:16px;border-radius:50%;background:var(--bg);
-    border:2px solid var(--c,var(--acc));box-shadow:0 0 16px -2px var(--c,var(--acc))}
-  .tn .y{font-family:var(--mono);font-size:.76rem;letter-spacing:.12em;color:var(--c,var(--acc));font-weight:700}
-  .tn .h{font-weight:800;font-size:1rem;margin-top:6px;letter-spacing:-.02em;line-height:1.22;color:var(--ink)}
-  .tn .p{color:var(--mut);font-size:.82rem;margin-top:6px;line-height:1.45}
-  @media(max-width:700px){
-    .tl{grid-template-columns:1fr;gap:20px}
-    .tl::before{left:7px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(180deg,var(--good),var(--acc2) 45%,var(--acc))}
-    .tn{padding:0 0 0 34px}
-  }
-
-  .sol .name{font-size:clamp(3.4rem,13vw,10rem);letter-spacing:-.06em;line-height:1.12;margin:-.04em 0 -.1em;padding-bottom:.08em;filter:drop-shadow(0 0 46px rgba(61,220,151,.22))}
-  .comp{padding:34px 34px 34px 38px}
-  .comp h3{font-size:1.75rem;font-weight:900;letter-spacing:-.035em}
-  .synth .punch{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.8rem,4.2vw,3rem);line-height:1.08;letter-spacing:-.01em;padding-right:.1em}
 </style>
+<meta property="og:image" content="https://power.scalingefficiency.com/social-preview.png?v=20260909">
+<meta property="og:image:secure_url" content="https://power.scalingefficiency.com/social-preview.png?v=20260909">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Who would own God? Mapping power at the AGI labs.">
+<meta name="twitter:image" content="https://power.scalingefficiency.com/social-preview.png?v=20260909">
+<meta name="twitter:image:alt" content="Who would own God? Mapping power at the AGI labs.">
+<meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="/polish.css?v=20260909">
 </head>
-<body class="a" data-sharetext="Who would own God? ≈18,000 people are building AGI at six labs. 18 hold the keys. Here's the map:">
-<div class="prog"></div>
+<body data-site="power">
+<a class="skip-link" href="#main">Skip to content</a>
 
-<nav><div class="wrap">
-  <a class="brand" href="#top">◢ POWER · MAP</a>
-  <div class="links">
+<nav aria-label="Main navigation"><div class="wrap">
+  <a class="brand" href="#top" aria-label="POWER · MAP — back to top"><img src="/favicon.svg" width="29" height="29" alt="">POWER · MAP</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links"><span class="menu-label">Menu</span><span aria-hidden="true">☰</span></button>
+  <div class="links" id="site-links">
     <a href="#thesis">The Stakes</a>
     <a href="#map">The Labs</a>
     <a href="#pattern">The Pattern</a>
@@ -400,33 +233,30 @@
     <a href="#solution" style="color:var(--good)">The Solution</a>
     <a href="https://fix.agireadiness.com/" style="color:var(--acc2)">For Insiders →</a>
   </div>
-  <button class="menu-b" type="button" aria-expanded="false">Menu</button>
-</div></nav>
+</div><div class="reading-progress" aria-hidden="true"><span></span></div></nav>
 
 <header id="top">
   <div class="grid-bg"></div>
-  <canvas id="fx" data-ax=".76" data-ay=".36" aria-hidden="true"></canvas>
-  <div class="apex-l" style="left:76%;top:36%">The apex<b>18 key-holders</b></div>
-  <div class="base-l">≈18,000 builders ↑</div>
   <div class="wrap hero-c">
+    <div class="hero-copy">
     <span class="tag mono"><span class="dot"></span>An open question about the next century</span>
     <h1>Who would<br>own <span class="em">God?</span></h1>
-    <p class="sub">Six labs are racing to build machine intelligence that could exceed our own. If any of them succeeds, the structure of who controls it — a CEO, a board, a trust, a state — becomes the most important fact about the human future. <b>So let's map it.</b></p>
-    <div class="hero-cta">
-      <a class="btn2 pri" href="#map">Map the power ↓</a>
-      <a class="btn2" href="#solution">The structure that can't be captured</a>
+    <p class="sub">A handful of labs are racing to build machine intelligence that could exceed our own. If any of them succeeds, the structure of who controls it — a CEO, a board, a trust, a state — becomes the most important fact about the human future. So let's map it.</p>
+    <div class="hero-actions">
+      <a class="action primary" href="#map">Explore the six labs <span aria-hidden="true">↗</span></a>
+      <a class="action" href="#thesis">Read the argument <span aria-hidden="true">↓</span></a>
     </div>
+    <div class="hero-note"><span>6 labs</span><span data-reading-time>Visual essay</span><span>Governance snapshot: 2025–26</span></div>
+    </div>
+    <figure class="hero-figure">
+      <div class="figure-kicker"><span>FOLLOW THE AUTHORITY</span><b>6 LABS</b></div>
+      <img src="/governance.svg" width="360" height="340" alt="A hierarchy from ultimate control through leadership to the people building the models.">
+      <figcaption><strong>Who holds the keys?</strong><br>Trace the chain from the model to the final decision.</figcaption>
+    </figure>
   </div>
 </header>
-
-<div class="stats"><div class="wrap">
-  <div class="stat"><div class="v" data-count="6">6</div><div class="k">labs racing to build it</div></div>
-  <div class="stat"><div class="v" data-count="18000" data-pre="≈">≈18,000</div><div class="k">people doing the building</div></div>
-  <div class="stat"><div class="v r" data-count="18">18</div><div class="k">people at the apex of control</div></div>
-  <div class="stat"><div class="v r">0</div><div class="k">structures where humanity decides</div></div>
-  <div class="note">Editorial tally from the public record mapped below — 8 OpenAI Foundation directors · 5 Anthropic trustees · Page &amp; Brin · Zuckerberg · Musk · Liang. Headcounts are approximate (late 2025–26); <a href="https://fix.agireadiness.com/#refs">sources</a>.</div>
-</div></div>
-<div class="marq" aria-hidden="true"><div class="trk"><span>Who holds the keys?</span><i>◢</i><span>Who can say no?</span><i>◢</i><span>Who checks the board?</span><i>◢</i><span>What happens at decisive advantage?</span><i>◢</i><span>Who decides for everyone else?</span><i>◢</i><span>Who holds the keys?</span><i>◢</i><span>Who can say no?</span><i>◢</i><span>Who checks the board?</span><i>◢</i><span>What happens at decisive advantage?</span><i>◢</i><span>Who decides for everyone else?</span><i>◢</i></div></div>
+<div class="section-route"><span class="mono">A guide to the argument</span><a href="#map">01 &nbsp; The labs ↗</a><a href="#pattern">02 &nbsp; The pattern ↗</a><a href="#solution">03 &nbsp; The proposed solution ↗</a></div>
+<main id="main" tabindex="-1">
 
 <!-- THESIS -->
 <section id="thesis" class="thesis">
@@ -464,7 +294,7 @@
     <h2 class="reveal">Map of the build-labs: who would own god, and through what mechanism.</h2>
     <p class="lead reveal">Each card reads the same way: who has <em>ultimate</em> control, how concentrated that control is, and the legal lever that secures it. Click any lab to trace the full chain of command. <span style="color:var(--mut)">Concentration scores are an editorial reading of public governance facts as of late 2025 / early 2026 — directional, not precise.</span></p>
 
-    <div class="filters reveal" id="filters">
+    <div class="filters reveal" id="filters" role="group" aria-label="Filter labs by control structure">
       <button class="on" data-f="all">All</button>
       <button data-f="lock">Single-person control</button>
       <button data-f="board">Board / mixed</button>
@@ -472,6 +302,7 @@
       <button data-f="state">State-adjacent</button>
     </div>
 
+    <p class="filter-status" id="filter-status" role="status" aria-live="polite"></p>
     <div class="labs" id="labs"></div>
   </div>
 </section>
@@ -489,9 +320,9 @@
     </div>
 
     <div class="spectrum reveal">
-      <div class="mono" style="color:var(--mut)">CONCENTRATION INDEX · ULTIMATE CONTROL, RANKED</div>
-      <div class="cidx" id="cidx"></div>
-      <div class="ends" style="margin-top:18px"><span>0 = structurally checked</span><span>100 = one person decides</span></div>
+      <div class="mono" style="color:var(--mut)">CONCENTRATION OF ULTIMATE CONTROL</div>
+      <div class="spectrum-bars" id="concentration-chart" aria-label="Editorial concentration scores, out of 100"></div>
+      <div class="ends"><span>0 · More distributed control</span><span>100 · More concentrated control</span></div>
       <div style="margin-top:18px;color:var(--mut);font-size:.84rem">*Anthropic is the most checked — yet its own charter lets a stockholder supermajority bend around the Trust. Even the best structure built so far has a trapdoor.</div>
     </div>
   </div>
@@ -559,12 +390,6 @@
 
     <div style="max-width:760px;margin:30px auto 0;text-align:left" class="reveal">
       <div class="mono" style="color:var(--acc);letter-spacing:.12em;margin-bottom:14px">EXHIBIT A — THE INTENTIONS DON'T HOLD</div>
-      <div class="tl">
-        <div class="tn" style="--c:var(--good)"><div class="y">2015</div><div class="h">Founded as a nonprofit</div><div class="p">So that no one could capture the upside of AGI.</div></div>
-        <div class="tn" style="--c:var(--acc2)"><div class="y">2019</div><div class="h">A capped-profit arm</div><div class="p">Investor returns are allowed — under a ceiling.</div></div>
-        <div class="tn" style="--c:var(--acc2)"><div class="y">2023</div><div class="h">The safety board fires the CEO</div><div class="p">He returns within days. The board is replaced.</div></div>
-        <div class="tn" style="--c:var(--acc)"><div class="y">2025</div><div class="h">The cap comes off</div><div class="p">A public-benefit corporation with no ceiling on returns.</div></div>
-      </div>
       <p class="lead" style="margin-top:0">Consider OpenAI. It was founded as a <em>nonprofit</em> explicitly so that no one could capture the upside of AGI. Then came a capped-profit arm. Then the cap came off. By 2025 it had restructured into a public-benefit corporation that can raise capital with no ceiling on investor returns — and twelve former employees filed a brief saying the company had <em>abandoned its nonprofit roots</em>. Sam Altman, briefly fired by his own safety-oriented board in 2023, returned and emerged with more control, not less. The founding tenets bent toward power — not because anyone was a villain, but because the structure permitted it.</p>
     </div>
 
@@ -626,30 +451,15 @@
   </div>
 </section>
 
-<div class="marq" aria-hidden="true"><div class="trk"><span>No one has built the foundation</span><i>◢</i><span>Absolute power corrupts absolutely</span><i>◢</i><span>Take the keys out of any single hand</span><i>◢</i><span>No one has built the foundation</span><i>◢</i><span>Absolute power corrupts absolutely</span><i>◢</i><span>Take the keys out of any single hand</span><i>◢</i></div></div>
-<div class="endcta"><div class="wrap">
-  <div><div class="mono" style="color:var(--acc2)">If you work inside one of these labs</div>
-    <div class="ec-h">You build it. <span class="serif">You don't control it.</span></div>
-    <p>A letter to the engineers and researchers — the six power maps, the fixes each lab would need, and the exit.</p></div>
-  <div class="ec-r"><a class="btn2 pri" href="https://fix.agireadiness.com/">Read “The People Inside” →</a><button type="button" class="btn2" data-share>Share this map ↗</button></div>
-</div></div>
+</main>
 <footer><div class="wrap">
   <span>POWER · MAP — a visual essay on AGI governance</span>
-  <span class="f-links"><a href="https://power.scalingefficiency.com/">The Power Map</a><a href="https://fix.agireadiness.com/">The People Inside</a><a href="https://power.scalingefficiency.com/#solution">Orgoneism</a></span>
   <span class="mono">Built for Jack · Persist Ventures · May 2026</span>
-</div></footer>
+<div class="reading-tools"><button class="share-button" type="button">Copy page link ↗</button><span class="share-status" role="status"></span></div></div></footer>
+<a href="#top" class="back-top" aria-label="Back to top">↑</a>
 
-<div class="dock" id="dock">
-  <div class="shpop" id="shpop">
-    <a id="sh-x" target="_blank" rel="noopener">Post on X ↗</a>
-    <a id="sh-li" target="_blank" rel="noopener">Share on LinkedIn ↗</a>
-    <button type="button" id="sh-cp">Copy link</button>
-  </div>
-  <button type="button" class="btn2 dk-b" data-share>Share ↗</button>
-</div>
-
-<div class="modal" id="modal"><div class="panel">
-  <button class="x" id="mx">×</button>
+<div class="modal" id="modal" hidden><div class="panel" role="dialog" aria-modal="true" aria-labelledby="mTitle" aria-describedby="mSub" tabindex="-1">
+  <button class="x" id="mx" type="button" aria-label="Close lab details">×</button>
   <h3 id="mTitle"></h3>
   <p id="mSub" style="color:var(--mut);margin-top:8px;font-size:.92rem"></p>
   <div class="chain" id="mChain"></div>
@@ -736,7 +546,7 @@ function render(filter){
   grid.innerHTML='';
   LABS.filter(l=>filter==='all'||l.cls.includes(filter)).forEach((l,i)=>{
     const el=document.createElement('div');
-    el.className='lab reveal';el.tabIndex=0;el.setAttribute('role','button');el.style.setProperty('--lc',l.color);
+    el.className='lab reveal';el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-label',l.nm+' — explore the chain of control');el.setAttribute('aria-haspopup','dialog');el.style.setProperty('--lc',l.color);
     el.innerHTML=`
       <div class="top">
         <div><div class="nm">${l.nm}</div><div class="loc">${l.loc}</div></div>
@@ -744,35 +554,64 @@ function render(filter){
       </div>
       <div class="body">
         <div class="meter">
-          <div class="ml"><span>Control concentration</span><span class="sc" style="color:${l.color}">${l.conc}<small>/100</small></span></div>
+          <div class="ml"><span>Control concentration</span><span>${l.conc}/100</span></div>
           <div class="track"><div class="fill" data-w="${l.conc}" style="background:${l.color}"></div></div>
         </div>
         <dl>${l.rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl>
         <div class="who"><div class="lbl">${l.whoLbl}</div><div class="nme">${l.who}</div></div>
-        <div class="trace mono">Trace the chain of command <span>→</span></div>
-      </div>`;
-    el.addEventListener('click',()=>openModal(l));
+      </div><div class="card-action">Explore the chain of control <span aria-hidden="true">↗</span></div>`;
+    el.addEventListener('click',()=>openModal(l,el));
+    el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openModal(l,el);}});
     grid.appendChild(el);
   });
+  document.getElementById('filter-status').textContent=`${grid.children.length} of ${LABS.length} labs · Select a card to trace control`;
   observe();
-  setTimeout(()=>document.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%'),120);
+  setTimeout(()=>grid.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%'),120);
 }
-function openModal(l){
+let modalTrigger=null;
+let previousBodyOverflow='';
+function openModal(l,trigger){
+  modalTrigger=trigger || document.activeElement;
+  previousBodyOverflow=document.body.style.overflow;
   document.getElementById('mTitle').textContent=l.nm;
   document.getElementById('mTitle').style.color=l.color;
   document.getElementById('mSub').textContent=l.chainSub;
   document.getElementById('mChain').innerHTML=l.chain.map(n=>`
     <div class="node"><div class="rail"><div class="ball" style="background:${l.color}"></div><div class="line"></div></div>
     <div class="ct"><div class="role">${n.role}</div><div class="who">${n.who}</div><div class="d">${n.d}</div></div></div>`).join('');
+  document.getElementById('modal').hidden=false;
   document.getElementById('modal').classList.add('show');
+  document.body.style.overflow='hidden';
+  document.getElementById('mx').focus();
 }
-document.getElementById('mx').onclick=()=>document.getElementById('modal').classList.remove('show');
-document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')e.currentTarget.classList.remove('show')};
-
-document.querySelectorAll('#filters button').forEach(b=>{
-  b.onclick=()=>{document.querySelectorAll('#filters button').forEach(x=>x.classList.remove('on'));
-    b.classList.add('on');render(b.dataset.f);};
+function closeModal(){
+  const modal=document.getElementById('modal');
+  modal.classList.remove('show');modal.hidden=true;
+  document.body.style.overflow=previousBodyOverflow;
+  if(modalTrigger && modalTrigger.isConnected)modalTrigger.focus({preventScroll:true});
+}
+document.getElementById('mx').onclick=closeModal;
+document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')closeModal()};
+document.addEventListener('keydown',e=>{
+  const modal=document.getElementById('modal');
+  if(modal.hidden)return;
+  if(e.key==='Escape'){e.preventDefault();closeModal();}
+  if(e.key==='Tab'){
+    const focusable=[...modal.querySelectorAll('button,a[href],[tabindex="0"]')];
+    const first=focusable[0],last=focusable[focusable.length-1];
+    if(e.shiftKey && document.activeElement===first){e.preventDefault();last.focus();}
+    else if(!e.shiftKey && document.activeElement===last){e.preventDefault();first.focus();}
+  }
 });
+document.querySelectorAll('#filters button').forEach(b=>{
+  b.setAttribute('aria-pressed',String(b.classList.contains('on')));
+  b.onclick=()=>{
+    document.querySelectorAll('#filters button').forEach(x=>{x.classList.remove('on');x.setAttribute('aria-pressed','false');});
+    b.classList.add('on');b.setAttribute('aria-pressed','true');render(b.dataset.f);
+  };
+});
+document.getElementById('concentration-chart').innerHTML=[...LABS].sort((a,b)=>b.conc-a.conc).map(l=>
+  `<div class="spectrum-row"><span>${l.nm==='Meta Superintelligence Labs'?'Meta':l.nm==='Google DeepMind'?'DeepMind':l.nm}</span><div class="track"><div class="fill" style="--score:${l.conc}%;--score-color:${l.color}"></div></div><span class="score">${l.conc}</span></div>`).join('');
 
 let io;
 function observe(){
@@ -781,99 +620,6 @@ function observe(){
 }
 render('all');observe();
 </script>
-<script>
-(function(){
-const $=(s,r)=>(r||document).querySelector(s),$$=(s,r)=>[...(r||document).querySelectorAll(s)];
-const RM=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches);
-const HAS_IO='IntersectionObserver' in window;
-
-/* progress + dock */
-const pg=$('.prog'),dock=$('#dock');
-function onS(){const m=document.documentElement.scrollHeight-innerHeight;
-  if(pg)pg.style.transform='scaleX('+(m>0?Math.min(1,scrollY/m):0)+')';
-  if(dock)dock.classList.toggle('vis',scrollY>innerHeight*.55)}
-addEventListener('scroll',onS,{passive:true});onS();
-
-/* mobile menu + active nav */
-const nav=$('nav'),mb=$('.menu-b');
-if(mb)mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
-$$('nav .links a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
-const map={};$$('nav .links a[href^="#"]').forEach(a=>{map[a.getAttribute('href').slice(1)]=a});
-if(HAS_IO){const so=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
-    $$('nav .links a.cur').forEach(x=>x.classList.remove('cur'));const a=map[e.target.id];if(a)a.classList.add('cur')}),{rootMargin:'-45% 0px -50% 0px'});
-  Object.keys(map).forEach(id=>{const s=document.getElementById(id);if(s)so.observe(s)})}
-
-/* card spotlight */
-const SP='.lab,.cc,.syllogism .step,.org,.tell,.ac,.bn,.lie,.fix,.comp,.callout,.verdict,.qbox,.cside,.vl,.mech';
-addEventListener('pointermove',e=>{const c=e.target&&e.target.closest&&e.target.closest(SP);if(!c)return;
-  const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true});
-
-/* staggered reveals */
-$$('.syllogism,.cgrid,.bignum,.act,.orggrid,.tells,.quietlie').forEach(g=>[...g.children].filter(c=>c.classList.contains('reveal')&&!c.classList.contains('in')).forEach((el,i)=>{
-  el.style.transitionDelay=(i%3)*90+'ms';el.addEventListener('transitionend',()=>{el.style.transitionDelay=''},{once:true})}));
-
-/* count-up */
-function cu(el){const to=+el.dataset.count,pre=el.dataset.pre||'',suf=el.dataset.suf||'';
-  const fin=()=>{el.textContent=pre+to.toLocaleString('en-US')+suf};
-  if(RM||!window.requestAnimationFrame||!window.performance)return fin();
-  const t0=performance.now(),D=1600;
-  (function f(t){const p=Math.min(1,Math.max(0,(t-t0)/D)),e=1-Math.pow(1-p,4);
-    el.textContent=pre+Math.round(to*e).toLocaleString('en-US')+suf;if(p<1)requestAnimationFrame(f);else fin()})(t0)}
-if(HAS_IO){const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){cu(e.target);co.unobserve(e.target)}}),{threshold:.4});
-  $$('[data-count]').forEach(el=>co.observe(el))}
-
-/* share */
-const sh=$('#shpop');
-if(sh){const url=location.origin+location.pathname,txt=document.body.dataset.sharetext||document.title;
-  $('#sh-x').href='https://twitter.com/intent/tweet?text='+encodeURIComponent(txt)+'&url='+encodeURIComponent(url);
-  $('#sh-li').href='https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(url);
-  const cp=$('#sh-cp');
-  cp.addEventListener('click',()=>{const done=()=>{cp.textContent='Link copied ✓';setTimeout(()=>{cp.textContent='Copy link'},1800)};
-    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(done,()=>{});
-    else{const t=document.createElement('textarea');t.value=url;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(_){}t.remove()}});
-  document.addEventListener('click',e=>{const s=e.target.closest&&e.target.closest('[data-share]');
-    if(s){e.preventDefault();if(dock)dock.classList.add('vis');sh.classList.toggle('on');return}
-    if(!(e.target.closest&&e.target.closest('#shpop')))sh.classList.remove('on')})}
-
-/* keyboard */
-addEventListener('keydown',e=>{
-  if(e.key==='Escape'){const m=$('#modal');if(m)m.classList.remove('show');if(sh)sh.classList.remove('on');if(nav)nav.classList.remove('open')}
-  if((e.key==='Enter'||e.key===' ')&&e.target&&e.target.matches&&e.target.matches('.lab,.tell')){e.preventDefault();e.target.click()}});
-
-/* hero: convergence field — many builders, one apex */
-const cv=$('#fx');
-if(cv&&cv.getContext){const x=cv.getContext('2d');if(x){
-  let W=0,H=0,ax=0,ay=0,P=[],run=true,raf=0;const dpr=Math.min(2,window.devicePixelRatio||1);
-  const AX=+cv.dataset.ax||.76,AY=+cv.dataset.ay||.36;
-  const mk=init=>({sx:Math.random()*W,sy:H+8+Math.random()*40,t:init?Math.random():0,v:.0014+Math.random()*.003,b:(Math.random()-.5)*.6,s:.7+Math.random()*1.6});
-  function size(){const r=cv.getBoundingClientRect();W=r.width;H=r.height;if(!W||!H)return;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
-    const m=W<900;ax=W*(m?.84:AX);ay=m?96:H*AY;const n=m?200:Math.min(760,Math.round(W*.48));P=[];for(let i=0;i<n;i++)P.push(mk(true))}
-  function draw(){if(!W)return;x.clearRect(0,0,W,H);
-    const R=Math.max(170,W*.17),g=x.createRadialGradient(ax,ay,0,ax,ay,R);
-    g.addColorStop(0,'rgba(255,77,77,.42)');g.addColorStop(.3,'rgba(255,120,60,.12)');g.addColorStop(1,'rgba(255,77,77,0)');
-    x.fillStyle=g;x.fillRect(ax-R,ay-R,R*2,R*2);
-    x.lineWidth=1;for(let i=0;i<=16;i++){x.strokeStyle='rgba(255,255,255,'+(i%4?0.028:0.05)+')';x.beginPath();x.moveTo(W*i/16,H);x.lineTo(ax,ay);x.stroke()}
-    for(const p of P){p.t+=p.v;if(p.t>=1)Object.assign(p,mk(false));
-      const e=p.t*p.t*(3-2*p.t),cx=p.sx+(ax-p.sx)*e+Math.sin(p.t*Math.PI)*p.b*W*.1,cy=p.sy+(ay-p.sy)*e;
-      const a=Math.min(1,p.t*5)*(.16+.8*e),s=p.s*(1-.4*e);
-      x.fillStyle='rgba('+Math.round(138+117*e)+','+Math.round(138-61*e)+','+Math.round(160-83*e)+','+a.toFixed(3)+')';
-      x.beginPath();x.arc(cx,cy,s,0,6.2832);x.fill()}
-    x.strokeStyle='rgba(255,130,130,.95)';x.lineWidth=1.6;x.beginPath();x.moveTo(ax,ay-22);x.lineTo(ax+20,ay+13);x.lineTo(ax-20,ay+13);x.closePath();
-    x.fillStyle='rgba(255,77,77,.22)';x.fill();x.stroke();
-    x.fillStyle='#fff';x.beginPath();x.arc(ax,ay+1,3.2,0,6.2832);x.fill()}
-  function loop(){raf=0;draw();if(run&&!RM)raf=requestAnimationFrame(loop)}
-  size();addEventListener('resize',()=>{size();if(!raf)loop()});
-  if(HAS_IO)new IntersectionObserver(es=>{run=es[0].isIntersecting;if(run&&!raf)loop()}).observe(cv);
-  loop();
-}}
-})();
-
-(function(){
-const ci=document.getElementById('cidx');
-if(ci&&typeof LABS!=='undefined'){ci.innerHTML=[...LABS].sort((a,b)=>b.conc-a.conc).map(l=>
-  '<div class="cr" style="--c:'+l.color+';--w:'+l.conc+'%"><div class="cn">'+l.nm.replace(' Superintelligence Labs','')+
-  '<small>'+l.badge.split(' · ')[0]+'</small></div><div class="cb"><div class="cfi"></div></div><div class="cv">'+l.conc+'</div></div>').join('')}
-})();
-</script>
+<script src="/experience.js?v=20260909" defer></script>
 </body>
 </html>
